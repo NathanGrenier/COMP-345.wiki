@@ -1,4 +1,4 @@
-This page acknowledges and credits third-party assets, resources, or contributions used in the project:
+## This page acknowledges and credits third-party assets, resources, or contributions used in the project:
 
  - Map Assets: https://www.funneractic.com/TowerBaseDefenseGame.html
  - Background Texture: https://dinvstudio.itch.io/dynamic-space-background-lite-free
